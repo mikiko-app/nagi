@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>购买前请确认｜Nagi手帐</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>:root{
+  --bg:#F4EDE0; --surface:#FFFBF4; --sunk:#EBE2D2; --ink:#2E2823; --muted:#7A6D60;
+  --line:#E0D4C1; --accent:#5B4636; --focus:#9A7446; --fill:#44607F;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:14px;line-height:2.05;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(122,109,96,.055) 1px,transparent 1px);background-size:22px 22px}
+.wrap{max-width:730px;margin:0 auto;padding:42px 18px 80px}
+
+/* ---- 見出し ---- */
+.hero{background:var(--surface);border:1px solid var(--line);border-radius:18px;
+  padding:34px 30px 30px;margin:0 0 16px}
+.hk{font-family:var(--mono);font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--focus)}
+h1{font-family:var(--serif);font-size:30px;font-weight:600;letter-spacing:.08em;line-height:1.55;margin:12px 0 0}
+.meta{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--muted);margin:14px 0 0}
+.hindex{margin:24px 0 0;padding-top:20px;border-top:1px solid var(--line);display:grid;gap:8px}
+.hindex div{display:flex;gap:12px;align-items:baseline;font-size:12.5px;color:var(--muted)}
+.hindex i{font-style:normal;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--focus)}
+
+/* ---- 節 ---- */
+section{background:var(--surface);border:1px solid var(--line);border-radius:18px;
+  padding:32px 30px 30px;margin:0 0 16px}
+.sh{display:flex;gap:13px;align-items:baseline;margin:0 0 22px;
+  padding-bottom:16px;border-bottom:1px solid var(--line)}
+.sh .n{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--fill)}
+.sh b{font-family:var(--serif);font-size:19.5px;font-weight:600;letter-spacing:.045em;line-height:1.65}
+h3{font-family:var(--serif);font-size:16px;font-weight:600;letter-spacing:.04em;line-height:1.7;
+  margin:30px 0 12px;color:var(--ink)}
+p{margin:0 0 15px}
+p:last-child{margin-bottom:0}
+.lead{font-family:var(--serif);font-size:16.5px;line-height:1.95;letter-spacing:.02em;margin:0 0 20px}
+b{font-weight:700}
+a{color:var(--fill);text-underline-offset:3px}
+
+ul{margin:4px 0 15px;padding:0;list-style:none}
+li{position:relative;padding-left:19px;margin-bottom:10px;line-height:2}
+li::before{content:"";position:absolute;left:2px;top:.95em;width:4px;height:4px;
+  background:var(--focus);opacity:.55;transform:rotate(45deg)}
+
+/* ---- 表 ---- */
+table{width:100%;border-collapse:collapse;margin:6px 0 15px;font-size:13.5px}
+th,td{text-align:left;padding:13px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.95}
+th{width:10em;padding-right:16px;font-weight:500;font-size:11.5px;letter-spacing:.06em;
+  color:var(--focus);font-family:var(--sans);white-space:nowrap}
+tr:last-child th,tr:last-child td{border-bottom:0}
+
+/* ---- 囲み ---- */
+.box{margin:0 0 22px;padding:19px 21px;background:var(--bg);
+  border-left:2px solid var(--fill);border-radius:3px}
+.note{margin:22px 0 0;padding:16px 19px;background:var(--bg);border-radius:12px;
+  font-size:12.5px;line-height:1.95;color:var(--muted)}
+.origin{margin:30px 0 0;padding:24px 26px 22px;border-radius:14px;background:var(--bg)}
+.origin span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--focus);margin-bottom:11px}
+.origin p{font-family:var(--serif);font-size:15px;line-height:1.95;letter-spacing:.015em}
+
+/* ---- Q&A ---- */
+.qa{margin:6px 0 0;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:17px 30px 17px 0;position:relative;
+  font-size:14px;font-weight:500;letter-spacing:.02em;line-height:1.8}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:7px;height:7px;
+  border-right:1px solid var(--focus);border-bottom:1px solid var(--focus);
+  transform:translateY(-70%) rotate(45deg);transition:transform .18s}
+details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+.a{padding:0 0 19px;font-size:13.5px;line-height:2.05;color:var(--muted)}
+.a p{margin:0 0 11px}
+
+/* ---- 連絡先 ---- */
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:18px;
+  padding:26px 30px;margin:0 0 16px}
+.contact .note{margin-top:15px}
+.leadcard{background:var(--surface);border:1px solid var(--line);border-radius:18px;
+  padding:28px 30px;margin:0 0 16px;border-left:3px solid var(--fill)}
+.leadcard .lead{margin:0}
+.contact .ck{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--focus)}
+.contact .cm{font-family:var(--serif);font-size:17px;letter-spacing:.02em;margin:8px 0 0;word-break:break-all}
+
+/* ---- PDCA ---- */
+.pdca{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:14px;margin:22px 0 0;overflow:hidden}
+.pdca > div{background:var(--bg);padding:20px 16px 18px}
+.pdca > div:nth-child(odd){padding-right:30px}
+.pdca > div:nth-child(even){padding-left:30px}
+.pdar{position:absolute;width:26px;height:26px;border-radius:50%;background:var(--surface);
+  border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
+  font-size:13px;line-height:1;color:var(--fill);transform:translate(-50%,-50%);z-index:2}
+.pdar.t{left:50%;top:25%}.pdar.r{left:75%;top:50%}
+.pdar.b{left:50%;top:75%}.pdar.l{left:25%;top:50%}
+.pdca .pk{font-family:var(--serif);font-size:30px;line-height:1;color:var(--fill);letter-spacing:.04em}
+.pdca b{display:block;font-size:14.5px;margin:9px 0 7px;letter-spacing:.03em}
+.pdca p{font-size:12.5px;line-height:1.9;color:var(--muted);margin:0}
+
+/* ---- メニュー一覧 ---- */
+.mcard{display:grid;grid-template-columns:auto 1fr;column-gap:16px;
+  border-top:1px solid var(--line);padding:28px 0 6px}
+.sh + .mcard{border-top:0;padding-top:4px}
+.mcard .mn{font-family:var(--serif);font-size:24px;line-height:1.05;color:var(--focus);opacity:.45;font-weight:600}
+.mcard h4{font-family:var(--serif);font-size:16.5px;font-weight:600;letter-spacing:.05em;margin:0 0 11px}
+.mcard .mb{min-width:0}
+.mcard ul{margin:0}
+.mcard li{font-size:13.5px;line-height:1.95;margin-bottom:8px}
+.mcard .mp{font-size:13.5px;line-height:1.95;margin:0 0 8px}
+.mcard h5{font-family:var(--serif);font-size:14px;font-weight:600;letter-spacing:.06em;margin:18px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+
+footer{margin:24px 0 0;padding:22px 30px;background:var(--surface);
+  border:1px solid var(--line);border-radius:18px;
+  display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;
+  font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--muted)}
+footer .sp{margin-left:auto}
+@media (max-width:540px){
+  .wrap{padding:26px 13px 60px}
+  .hero,section,.contact,footer,.leadcard{padding-left:19px;padding-right:19px;border-radius:15px}
+  .hero{padding-top:28px}
+  h1{font-size:24px}
+  .sh b{font-size:17.5px}
+  .lead{font-size:15.5px}
+  th{width:auto;display:block;border:0;padding:12px 0 0}
+  td{display:block;padding:2px 0 12px}
+  tr:last-child td{border-bottom:0}
+}</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="hk">Before you buy</div>
+    <h1>购买前请确认</h1>
+    <p class="meta">Nagi手帐　最后更新：2026年11月19日</p>
+  </div>
+  <section><div class="sh"><span class="n">01</span><b>可同步的设备</b></div>
+    <p class="lead">写给也在 iPhone、iPad、Android 上使用 Nagi手帐的您。可使用的设备，取决于在哪里购买方案。</p><p>可在 iPhone、iPad、Mac、Android、Windows 之间同步记录。</p><p>iPhone、iPad、Mac 之间使用 iCloud；与 Android、Windows 同步时，可从 OneDrive、Google 云端硬盘、Dropbox 中选择。都是您自己的账号。我们不设服务器。</p>
+  </section>
+  <section><div class="sh"><span class="n">02</span><b>购买的方案可使用的设备</b></div>
+    <table><tr><th>App Store（iPhone、iPad、Mac）</th><td>所有已同步的设备（包括 Android、Windows）</td></tr><tr><th>Google Play（Android）</th><td>仅 Android</td></tr><tr><th>Microsoft Store（Windows）</th><td>仅 Windows</td></tr></table><p>如果您有 iPhone、iPad 或 Mac，在 App Store 购买，一次购买即可在其他设备上使用。</p>
+  </section>
+  <section><div class="sh"><span class="n">03</span><b>免费期</b></div>
+    <table><tr><th>App Store、Google Play</th><td>3天</td></tr><tr><th>Microsoft Store</th><td>1周</td></tr></table><p>在免费期结束前取消，则不会收费。</p>
+  </section>
+  <section><div class="sh"><span class="n">04</span><b>重复购买时</b></div>
+    <p>请在购买的商店取消不使用的方案。</p><table><tr><th>App Store</th><td>iPhone 的“设置”→ 您的姓名 →“订阅”</td></tr><tr><th>Google Play</th><td>Google Play 商店应用 → 个人资料图标 →“付款和订阅”→“订阅”</td></tr><tr><th>Microsoft Store</th><td>account.microsoft.com 的“服务和订阅”</td></tr></table><p>退款依各商店的规定。</p>
+  </section>
+  <section><div class="sh"><span class="n">05</span><b>联系我们</b></div>
+    <p><a href="mailto:nagitecho.support@gmail.com">nagitecho.support@gmail.com</a></p>
+  </section>
+
+  <footer><span>NAGI</span><span><a href="./support.html">返回支持</a></span></footer>
+</div>
+</body>
+</html>
