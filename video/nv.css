@@ -1,0 +1,55 @@
+/* Nagi手帳 動画（紹介ページ・動画のページで共通） */
+.nvg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+.nvc{text-decoration:none;color:inherit}.nvc>span{display:block}.nvg.row{display:flex;justify-content:center;flex-wrap:wrap}.nvg.row .nvc{width:calc((100% - 44px) / 3);max-width:280px}
+@media(max-width:760px){.nvg{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.nvg.row .nvc{width:calc((100% - 14px) / 2)}.nvg.row .nvc:nth-child(3){display:none}}
+.nvc{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:10px;align-content:start;background:var(--surf,#fff);border:1px solid var(--line,#E3E3DF);border-radius:22px;padding:10px 10px 16px;transition:transform .25s,box-shadow .25s}
+.nvc:hover{transform:translateY(-3px);box-shadow:0 22px 40px -26px rgba(0,0,0,.4)}
+.nvc:focus-visible{outline:2px solid var(--navy,#2F4A6B);outline-offset:3px}
+.nvt{position:relative;aspect-ratio:9/16;border-radius:15px;overflow:hidden;background:#E7E6E2}
+.nvt img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.nvc:hover .nvt img{transform:scale(1.03)}
+.nvp{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.nvp svg{width:18px;height:18px;margin-left:3px;fill:var(--ink,#1C1C1E)}
+.nvl{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-family:var(--mono,monospace);font-size:11px;padding:1px 9px;border-radius:99px}
+.nvn{position:absolute;left:10px;top:10px;background:var(--gold,#B89255);color:#fff;font-family:var(--mono,monospace);font-size:10px;letter-spacing:.14em;padding:2px 9px;border-radius:99px}
+.nve{font-family:var(--mono,monospace);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#B89255);padding:0 4px;line-height:1.5}
+.nvh{font-weight:700;font-size:15px;line-height:1.55;padding:0 4px;margin-top:-4px}
+.nvm{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:0 4px;font-size:12px;color:var(--mute,#6B6B70)}
+.nvb{font-size:11px;border:1px solid var(--line,#E3E3DF);border-radius:99px;padding:0 9px;color:var(--navy,#2F4A6B)}
+/* 再生の窓 */
+.nvo{position:fixed;inset:0;z-index:80;background:rgba(18,18,20,.74);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom))}
+.nvo.on{display:flex}
+.nvx{position:absolute;left:14px;top:14px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.9);cursor:pointer;display:grid;place-items:center;z-index:3;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.nvx svg{width:16px;height:16px}
+.nvbox{position:relative;display:flex;align-items:stretch;height:min(80dvh,760px);background:var(--surf,#fff);border-radius:28px;overflow:hidden;max-height:calc(100dvh - 32px);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+.nvw{flex:none;background:#000;height:100%;aspect-ratio:9/16;position:relative}
+.nvw video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
+.nvs{width:360px;display:flex;flex-direction:column;padding:28px 24px 20px;gap:14px;min-width:0;min-height:0}
+.nvsc{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:12px;align-items:flex-start;padding-right:4px}
+.nvhow{font-size:13.5px;line-height:1.75;color:#3A3A3E;border-top:1px solid var(--line,#E3E3DF);padding-top:12px;width:100%}.nvhow:empty{display:none}.nvhow b{display:block;font-size:12px;letter-spacing:.08em;color:var(--mute,#6B6B70);margin-bottom:6px}.nvhow ul{margin:0;padding-left:1.1em;display:grid;gap:5px}
+.nvpage{font-size:13px;color:var(--navy,#2F4A6B);text-decoration:none}.nvpage:hover{text-decoration:underline}
+.nvs .nve{padding:0}
+.nvs h3{font-family:var(--min,serif);font-weight:700;font-size:21px;line-height:1.5;margin:0}
+.nvs .nvm{padding:0}
+.nvig{display:inline-flex;margin:0;align-items:center;gap:8px;font-size:13px;color:var(--mute,#6B6B70);text-decoration:none;border:1px solid var(--line,#E3E3DF);border-radius:99px;padding:6px 14px;align-self:flex-start;margin-top:4px}
+.nvig:hover{color:var(--ink,#1C1C1E)}.nvig svg{width:15px;height:15px}
+.nvst{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px}.nvst a{display:block;line-height:0}.nvst .as,.nvst .ms{height:40px;width:auto}.nvst .gp{height:52px;width:auto;margin:-6px -5px}
+.nvnav{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nvnb{font:inherit;font-size:13px;border-radius:14px;padding:10px 12px;cursor:pointer;border:1px solid var(--line,#E3E3DF);background:var(--surf,#fff);color:var(--ink,#1C1C1E);text-align:left;display:grid;gap:2px;min-width:0}
+.nvnb small{font-family:var(--mono,monospace);font-size:10px;letter-spacing:.12em;color:var(--mute,#6B6B70)}
+.nvnb span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nvnb.nx{background:var(--ink,#1C1C1E);color:#fff;border-color:var(--ink,#1C1C1E);text-align:right}
+.nvnb.nx small{color:rgba(255,255,255,.65)}
+.nvnb:disabled{opacity:.3;cursor:default}
+.nvend{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(0,0,0,.6);color:#fff;text-align:center;padding:20px}
+.nvend.on{display:flex}
+.nvend button{font:inherit;font-size:14px;border:0;border-radius:99px;padding:10px 22px;cursor:pointer;background:#fff;color:var(--ink,#1C1C1E)}
+.nvend .ag{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+@media(max-width:760px){
+ .nvbox{flex-direction:column;width:min(420px,100%);border-radius:22px;height:auto;max-height:calc(100dvh - 24px)}
+ .nvs{width:auto;flex:1;min-height:0}.nvhow{display:none}
+ .nvw{width:100%;height:50dvh;aspect-ratio:auto}
+ .nvs{padding:14px 18px 16px;gap:8px}.nvs h3{font-size:17px}.nvig{display:none}
+ .nvst{gap:6px;margin-top:2px}.nvst .as,.nvst .ms{height:30px}.nvst .gp{height:39px;margin:-4px -3px}
+ .nvnb{padding:8px 10px}
+}
