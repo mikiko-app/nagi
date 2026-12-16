@@ -1,6 +1,116 @@
 {
  "videos": [
   {
+   "id": "focus",
+   "date": "2026-12-16",
+   "en": "Deep Focus",
+   "t": {
+    "ja": "自分に合った、集中のかたち。",
+    "en": "Focus, your way.",
+    "zh-Hans": "适合自己的专注方式。",
+    "zh-Hant": "適合自己的專注方式。",
+    "ko": "나에게 맞는 집중의 형태."
+   },
+   "plan": "premium",
+   "len": "1:54",
+   "lens": {
+    "ja": "1:54"
+   },
+   "help": {
+    "ja": [
+     "TO-DO の名前を押して時計のボタンを押すと、その TO-DO でポモドーロを始めます。作業した時間は、その TO-DO の時間の記録に入ります。",
+     "ポモドーロ・休憩の札の時間を押すと、作業と休憩の分数をその場で変えられます。変えた分数は次回も使います。",
+     "ポモドーロで作業を始めると、集中モードがオンになります。休憩に入るときと終えるときに、オフになります。",
+     "計測を止めたときに、集中度と場所を選びます。分析の「集中を左右するもの」に使います。使わない方はオフにしてください。オフにすると、この分析は表示されません。"
+    ],
+    "en": [
+     "Tap a TO-DO's name, then tap the clock button to start a Pomodoro for that TO-DO. The time you work is added to that TO-DO's time log.",
+     "Tap the time on the Pomodoro or Break card to change the work and break minutes right there. The new minutes are used next time too.",
+     "When you start working in Pomodoro, Focus mode turns on. It turns off when a break starts and when you finish.",
+     "When you stop the timer, you choose how focused you were and where you were. This is used for “What Affects Your Focus” in Analysis. Turn it off if you don't need it. When it is off, this analysis is not shown."
+    ],
+    "zh-Hans": [
+     "点按 TO-DO 的名称，再点按时钟按钮，即可用该 TO-DO 开始番茄钟。工作的时间会记入该 TO-DO 的时间记录。",
+     "点按番茄钟・休息卡片上的时间，即可当场更改工作和休息的分钟数。更改后的分钟数下次也会使用。",
+     "在番茄钟中开始工作时，专注模式会打开。开始休息和结束时，会关闭。",
+     "停止计时时，选择专注度和地点。用于分析中的“影响专注的因素”。不需要的话请关闭。关闭后，不显示这项分析。"
+    ],
+    "zh-Hant": [
+     "點按 TO-DO 的名稱，再點按時鐘按鈕，即可用該 TO-DO 開始番茄鐘。工作的時間會記入該 TO-DO 的時間記錄。",
+     "點按番茄鐘・休息卡片上的時間，即可當場變更工作和休息的分鐘數。變更後的分鐘數下次也會使用。",
+     "在番茄鐘中開始工作時，專注模式會開啟。開始休息和結束時，會關閉。",
+     "停止計時時，選擇專注度和地點。用於分析中的「影響專注的因素」。不需要的話請關閉。關閉後，不顯示這項分析。"
+    ],
+    "ko": [
+     "TO-DO 이름을 누르고 시계 버튼을 누르면 그 TO-DO로 뽀모도로를 시작해요. 작업한 시간은 그 TO-DO의 시간 기록에 들어가요.",
+     "뽀모도로·휴식 카드의 시간을 누르면 작업과 휴식 시간을 그 자리에서 바꿀 수 있어요. 바꾼 시간은 다음에도 써요.",
+     "뽀모도로에서 작업을 시작하면 집중 모드가 켜집니다. 휴식을 시작할 때와 마칠 때 꺼집니다.",
+     "측정을 멈출 때 집중도와 장소를 고릅니다. 분석의 '집중을 좌우하는 것'에 사용합니다. 필요 없으면 끄세요. 끄면 이 분석은 표시되지 않습니다."
+    ]
+   },
+   "langs": [
+    "ja"
+   ],
+   "h": {
+    "ja": "7d17129ca6"
+   }
+  },
+  {
+   "id": "matrix",
+   "date": "2026-12-15",
+   "en": "Priority Matrix",
+   "t": {
+    "ja": "優先順位を整え、大切なことに時間を。",
+    "en": "Prioritize, and make time for what matters.",
+    "zh-Hans": "理清优先顺序，把时间留给重要的事。",
+    "zh-Hant": "理清優先順序，把時間留給重要的事。",
+    "ko": "우선순위를 정리하고, 중요한 일에 시간을."
+   },
+   "plan": "premium",
+   "len": "1:25",
+   "lens": {
+    "ja": "1:25"
+   },
+   "help": {
+    "ja": [
+     "「時間を組む」の「マトリクスで整理」で、TO-DO を緊急と重要の4つの枠に分け、今日やる順を決められます。決めた順は「時間を組む」に並びます。Premium で使えます。",
+     "TO-DO の見出しの右の「時間を組む」で、1日の時間の軸に TO-DO を置けます。",
+     "iPhone・iPad は長押ししてから、Macはそのままつかんで置きます。15分ごとに止まります。",
+     "朝の手帳タイムでも組めます。"
+    ],
+    "en": [
+     "“Sort on a matrix” in “Plan the day” lets you sort to-dos into four boxes by urgency and importance and decide today's order. That order is used in “Plan the day”. Available with Premium.",
+     "“Plan time” to the right of the TO-DO heading lets you place TO-DOs on the day’s timeline.",
+     "On iPhone and iPad, long-press first; on Mac, just drag. Items snap every 15 minutes.",
+     "You can also plan in morning journal time."
+    ],
+    "zh-Hans": [
+     "可以在“安排时间”的“用矩阵整理”中，把待办事项按紧急和重要分到四个框里，并决定今天的顺序。决定的顺序会显示在“安排时间”中。可在 Premium 中使用。",
+     "用 TO-DO 标题右侧的“安排时间”，可以把 TO-DO 放到一天的时间轴上。",
+     "iPhone 和 iPad 先长按，Mac 直接拖动放置。每15分钟对齐一次。",
+     "也可以在早上手帐时间中安排。"
+    ],
+    "zh-Hant": [
+     "可以在「安排時間」的「用矩陣整理」中，把待辦事項按緊急和重要分到四個框裡，並決定今天的順序。決定的順序會顯示在「安排時間」中。可在 Premium 中使用。",
+     "用 TO-DO 標題右側的「安排時間」，可以把 TO-DO 放到一天的時間軸上。",
+     "iPhone 和 iPad 先長按，Mac 直接拖動放置。每15分鐘對齊一次。",
+     "也可以在早上手帳時間中安排。"
+    ],
+    "ko": [
+     "‘시간 짜기’의 ‘매트릭스로 정리’에서 TO-DO를 긴급과 중요의 4개 칸으로 나누고 오늘의 순서를 정할 수 있어요. 정한 순서는 ‘시간 짜기’에 나와요. Premium에서 쓸 수 있어요.",
+     "TO-DO 제목 오른쪽의 ‘시간 계획’으로 하루의 시간 축에 TO-DO를 놓을 수 있어요.",
+     "iPhone·iPad는 길게 누른 뒤, Mac은 그대로 잡아서 놓아요. 15분 단위로 맞춰져요.",
+     "아침 플래너 타임에서도 짤 수 있어요."
+    ]
+   },
+   "langs": [
+    "ja"
+   ],
+   "h": {
+    "ja": "8f56b2bfc8"
+   }
+  },
+  {
    "id": "cashflow",
    "date": "2026-12-13",
    "en": "Cash Flow",
