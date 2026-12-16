@@ -14,7 +14,11 @@
    "plan": "premium",
    "len": "1:54",
    "lens": {
-    "ja": "1:54"
+    "ja": "1:54",
+    "en": "1:55",
+    "zh-Hans": "1:56",
+    "zh-Hant": "1:55",
+    "ko": "1:55"
    },
    "help": {
     "ja": [
@@ -49,10 +53,18 @@
     ]
    },
    "langs": [
-    "ja"
+    "ja",
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ko"
    ],
    "h": {
-    "ja": "7d17129ca6"
+    "ja": "7d17129ca6",
+    "en": "a0e1fc7ffa",
+    "zh-Hans": "b12a73f25c",
+    "zh-Hant": "8755e3de22",
+    "ko": "815427eade"
    }
   },
   {
@@ -69,7 +81,11 @@
    "plan": "premium",
    "len": "1:25",
    "lens": {
-    "ja": "1:25"
+    "ja": "1:25",
+    "en": "1:25",
+    "zh-Hans": "1:25",
+    "zh-Hant": "1:25",
+    "ko": "1:25"
    },
    "help": {
     "ja": [
@@ -104,10 +120,18 @@
     ]
    },
    "langs": [
-    "ja"
+    "ja",
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ko"
    ],
    "h": {
-    "ja": "8f56b2bfc8"
+    "ja": "8f56b2bfc8",
+    "en": "a6af6f17ec",
+    "zh-Hans": "fd90a46a10",
+    "zh-Hant": "8b48cdbb6c",
+    "ko": "731bc791da"
    }
   },
   {
