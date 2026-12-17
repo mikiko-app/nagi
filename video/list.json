@@ -1,6 +1,165 @@
 {
  "videos": [
   {
+   "id": "values-goals",
+   "date": "2026-12-18",
+   "en": "Values & Goals",
+   "t": {
+    "ja": "あなたは、何を大切にして生きていきたいですか？",
+    "en": "What do you want to value in your life?",
+    "zh-Hans": "你想珍惜什么，过怎样的人生？",
+    "zh-Hant": "你想珍惜什麼，過怎樣的人生？",
+    "ko": "당신은 무엇을 소중히 여기며 살아가고 싶나요?"
+   },
+   "plan": "premium",
+   "len": "1:40",
+   "lens": {
+    "ja": "1:40",
+    "en": "1:44",
+    "zh-Hans": "1:39",
+    "zh-Hant": "1:39",
+    "ko": "1:40"
+   },
+   "help": {
+    "ja": [
+     "価値観とマイルールを置く画面です。朝の手帳タイムの最初に出ます。",
+     "価値観には、1つずつ写真を付けられます。",
+     "写真を付けた価値観は、朝の手帳タイムでも写真と一緒に出ます。",
+     "自分・家庭・仕事などの役割ごとに、10年後から今週まで、目標を順に細かくしていく画面です。",
+     "段は、10年後・5年後・3年後・1年・3ヶ月・今月・今週です。",
+     "役割ごとに、「何のために」と「ビジョン」も書けます。",
+     "目標は印刷できます。「役割ごとに1枚」か「全役割の表」を選べます。"
+    ],
+    "en": [
+     "A screen for your values and personal rules. It appears at the start of morning journal time.",
+     "You can add a photo to each value.",
+     "Values with a photo also appear with their photo in morning journal time.",
+     "A screen for breaking goals down step by step, from 10 years ahead to this week, for each role such as yourself, family and work.",
+     "The steps are 10 years, 5 years, 3 years, 1 year, 3 months, this month and this week.",
+     "For each role, you can also write “What for” and “Vision”.",
+     "You can print goals. Choose “One role per panel” or “Table of all roles”."
+    ],
+    "zh-Hans": [
+     "放置价值观和个人规则的画面。会显示在早上手帐时间的开头。",
+     "每个价值观都可以加一张照片。",
+     "附上照片的价值观，在早晨的手帐时间中也会和照片一起显示。",
+     "按自己、家庭、工作等角色，从10年后到本周，逐步细化目标的画面。",
+     "阶段为10年后、5年后、3年后、1年、3个月、本月、本周。",
+     "每个角色也可以写“为了什么”和“愿景”。",
+     "目标可以打印。可选择“每个角色一栏”或“全部角色一览表”。"
+    ],
+    "zh-Hant": [
+     "放置價值觀和個人規則的畫面。會顯示在早上手帳時間的開頭。",
+     "每個價值觀都可以加一張照片。",
+     "附上照片的價值觀，在早晨的手帳時間中也會和照片一起顯示。",
+     "按自己、家庭、工作等角色，從10年後到本週，逐步細化目標的畫面。",
+     "階段為10年後、5年後、3年後、1年、3個月、本月、本週。",
+     "每個角色也可以寫「為了什麼」和「願景」。",
+     "目標可以列印。可選擇「每個角色一欄」或「全部角色一覽表」。"
+    ],
+    "ko": [
+     "가치관과 나만의 규칙을 두는 화면이에요. 아침 플래너 타임의 처음에 표시돼요.",
+     "가치관마다 사진을 하나씩 붙일 수 있어요.",
+     "사진을 붙인 가치관은 아침 플래너 타임에서도 사진과 함께 표시돼요.",
+     "나·가정·일 등의 역할마다 10년 후부터 이번 주까지 목표를 차례로 구체화해 나가는 화면이에요.",
+     "단계는 10년 후·5년 후·3년 후·1년·3개월·이번 달·이번 주예요.",
+     "역할마다 ‘무엇을 위해’와 ‘비전’도 쓸 수 있어요.",
+     "목표는 인쇄할 수 있어요. ‘역할마다 1장’ 또는 ‘전체 역할 표’를 고를 수 있어요."
+    ]
+   },
+   "lines": {
+    "ja": [
+     "あなたは、何を大切にして生きていきたいですか？",
+     "大切にしたいことを、言葉と写真で残します。",
+     "日々の暮らしの中で、心がけたいことも。",
+     "役割ごとに、ありたい姿を考えます。",
+     "何のために。どんな自分でありたいか。",
+     "望む未来から、今取り組むことへ。",
+     "自分と家族の未来を見据えながら。",
+     "毎朝、大切にしたいことを思い出します。",
+     "目標を、今日の行動につなげます。",
+     "週末の手帳タイムでは、今週の目標の結果を登録できます。",
+     "一歩ずつ、着実に。",
+     "振り返りながら、自分らしい未来へ。",
+     "日々の暮らしを整え、自分らしく前へ進む。"
+    ],
+    "en": [
+     "What do you want to value in your life?",
+     "Keep what matters to you in words and photos.",
+     "And what you want to keep in mind in everyday life.",
+     "Think about who you want to be in each of your roles.",
+     "Why it matters, and who you want to be.",
+     "From the future you want to what you work on now.",
+     "Looking ahead to your future and your family's.",
+     "Every morning, remember what matters to you.",
+     "Turn your goals into today's actions.",
+     "In Weekend journal time, record this week's goal results.",
+     "Step by step, steadily.",
+     "Look back, and move toward your own future.",
+     "Shape your days and move forward your way."
+    ],
+    "zh-Hans": [
+     "你想珍惜什么，过怎样的人生？",
+     "用文字和照片，记下想要珍惜的事。",
+     "还有日常生活中想要注意的事。",
+     "按不同角色，思考想成为的样子。",
+     "为了什么。想成为怎样的自己。",
+     "从期望的未来，到现在要做的事。",
+     "同时展望自己和家人的未来。",
+     "每天早晨，想起想要珍惜的事。",
+     "把目标连接到今天的行动。",
+     "在周末的手帐时间，可以登记本周目标的结果。",
+     "一步一步，踏实前进。",
+     "一边回顾，一边走向属于自己的未来。",
+     "整理每一天，以自己的方式向前迈进。"
+    ],
+    "zh-Hant": [
+     "你想珍惜什麼，過怎樣的人生？",
+     "用文字和照片，記下想要珍惜的事。",
+     "還有日常生活中想要留意的事。",
+     "依不同角色，思考想成為的樣子。",
+     "為了什麼。想成為怎樣的自己。",
+     "從期望的未來，到現在要做的事。",
+     "同時展望自己和家人的未來。",
+     "每天早晨，想起想要珍惜的事。",
+     "把目標連結到今天的行動。",
+     "在週末的手帳時間，可以登記本週目標的結果。",
+     "一步一步，踏實前進。",
+     "一邊回顧，一邊走向屬於自己的未來。",
+     "整理每一天，以自己的方式向前邁進。"
+    ],
+    "ko": [
+     "당신은 무엇을 소중히 여기며 살아가고 싶나요?",
+     "소중히 여기고 싶은 것을 글과 사진으로 남깁니다.",
+     "일상 속에서 마음에 두고 싶은 것도.",
+     "역할마다 되고 싶은 모습을 생각합니다.",
+     "무엇을 위해. 어떤 내가 되고 싶은지.",
+     "바라는 미래에서, 지금 할 일로.",
+     "나와 가족의 미래를 내다보며.",
+     "매일 아침, 소중히 여기고 싶은 것을 떠올립니다.",
+     "목표를 오늘의 행동으로 연결합니다.",
+     "주말 플래너 타임에서는 이번 주 목표의 결과를 기록할 수 있습니다.",
+     "한 걸음씩, 꾸준히.",
+     "돌아보며, 나다운 미래로.",
+     "하루하루를 정돈하고, 나답게 앞으로 나아갑니다."
+    ]
+   },
+   "langs": [
+    "ja",
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ko"
+   ],
+   "h": {
+    "ja": "3eb6b10c5b",
+    "en": "113b1b7ebb",
+    "zh-Hans": "b42d482122",
+    "zh-Hant": "5c3ec0c078",
+    "ko": "31fba27683"
+   }
+  },
+  {
    "id": "focus",
    "date": "2026-12-16",
    "en": "Deep Focus",
