@@ -160,6 +160,105 @@
    }
   },
   {
+   "id": "year-end",
+   "date": "2026-12-18",
+   "en": "Yearly Journal Time",
+   "t": {
+    "ja": "一年を振り返り、新しい一年へ。",
+    "en": "Look back on the year, and step into the new one.",
+    "zh-Hans": "回顾一年，迈向新的一年。",
+    "zh-Hant": "回顧一年，邁向新的一年。",
+    "ko": "한 해를 돌아보고, 새해로."
+   },
+   "plan": "free",
+   "len": "1:06",
+   "lens": {
+    "ja": "1:06",
+    "en": "1:06",
+    "zh-Hans": "1:06",
+    "zh-Hant": "1:06",
+    "ko": "1:06"
+   },
+   "help": {
+    "ja": [
+     "途中で閉じても、書きかけは保存されます。次に開いたときに続きから書けます。",
+     "終えると1枚のまとめになり、日記にも入ります。"
+    ],
+    "en": [
+     "If you close it partway, what you wrote is saved. Next time you can continue where you left off.",
+     "When you finish, it becomes one summary and is also added to the diary."
+    ],
+    "zh-Hans": [
+     "中途关闭时，已写的内容会保存。下次打开可以接着写。",
+     "完成后会整理成一页总结，也会加入日记。"
+    ],
+    "zh-Hant": [
+     "中途關閉時，已寫的內容會儲存。下次打開可以接著寫。",
+     "完成後會整理成一頁總結，也會加入日記。"
+    ],
+    "ko": [
+     "도중에 닫아도 쓰던 내용은 저장돼요. 다음에 열면 이어서 쓸 수 있어요.",
+     "마치면 한 장의 요약이 되고, 일기에도 들어가요."
+    ]
+   },
+   "lines": {
+    "ja": [
+     "今年は、どんな一年でしたか？",
+     "質問に答えながら、一年を振り返り、来年を描く。",
+     "年末の手帳タイム　Nagi手帳　無料でご利用いただけます",
+     "Nagi手帳に書きためた1年の記録を、まとめて振り返れます。",
+     "一年を、さまざまな角度から。",
+     "一年を振り返り、新しい一年へ。"
+    ],
+    "en": [
+     "How was your year?",
+     "Answer questions to look back on your year and picture the next.",
+     "Yearly Journal Time Nagi Planner Free to use",
+     "Look back on a year of records you kept in Nagi Planner.",
+     "Your year, from many angles.",
+     "Look back on the year, and step into the new one."
+    ],
+    "zh-Hans": [
+     "今年过得怎么样？",
+     "回答问题，回顾一年，描绘来年。",
+     "年度手帐时间　Nagi手帐　可免费使用",
+     "把记在Nagi手帐里的一年记录，汇总起来回顾。",
+     "从多个角度回顾一年。",
+     "回顾一年，迈向新的一年。"
+    ],
+    "zh-Hant": [
+     "今年過得怎麼樣？",
+     "回答問題，回顧一年，描繪來年。",
+     "年度手帳時間　Nagi手帳　可免費使用",
+     "把記在Nagi手帳裡的一年紀錄，彙整起來回顧。",
+     "從多個角度回顧一年。",
+     "回顧一年，邁向新的一年。"
+    ],
+    "ko": [
+     "올해는 어떤 한 해였나요?",
+     "질문에 답하며한 해를 돌아보고, 새해를 그려요.",
+     "연말 플래너 타임　Nagi 플래너　무료로 이용할 수 있어요",
+     "Nagi 플래너에 쌓아 온1년의 기록을 한눈에 돌아봐요.",
+     "다양한 시선으로 돌아보는 한 해.",
+     "한 해를 돌아보고, 새해로."
+    ]
+   },
+   "langs": [
+    "ja",
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ko"
+   ],
+   "h": {
+    "ja": "64517198c5",
+    "en": "fa19984cce",
+    "zh-Hans": "64304a021e",
+    "zh-Hant": "d544d91144",
+    "ko": "355b05e4db"
+   }
+  },
+  {
    "id": "focus",
    "date": "2026-12-16",
    "en": "Deep Focus",
